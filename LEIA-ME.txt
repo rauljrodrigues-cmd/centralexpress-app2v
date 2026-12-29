@@ -1,0 +1,30 @@
+CS FACCAO TEXTIL LTDA - SITE INSTITUCIONAL
+
+Arquivos:
+- index.html: página inicial
+- sobre.html: apresentação institucional
+- politica-privacidade.html: política de privacidade
+- termos-de-uso.html: termos de uso
+- assets/css/style.css: estilos personalizados
+- assets/js/main.js: script simples para o ano do rodapé
+
+Como visualizar:
+1. Extraia o arquivo ZIP.
+2. Abra index.html no navegador.
+3. Para publicar, envie todos os arquivos mantendo a mesma estrutura de pastas para sua hospedagem.
+
+Tecnologias:
+- HTML5
+- CSS3
+- Bootstrap 5.3.3 via CDN
+- Bootstrap Icons via CDN
+
+IMAGENS:
+As imagens atuais são referências remotas do Unsplash. Antes de publicar, recomendo substituir pelas imagens que você enviar e conferir as licenças/termos vigentes de qualquer imagem de terceiros. Os caminhos das imagens estão no HTML e no arquivo assets/css/style.css.
+
+IMPORTANTE:
+- Os textos legais são modelos iniciais e precisam ser revisados conforme as ferramentas e práticas reais do site, especialmente se forem instalados Google Ads tags, Google Analytics, pixels, formulários ou cookies.
+- O site ainda não possui formulário de envio de dados.
+- O mapa é incorporado pelo Google Maps.
+- Confira se o e-mail e o telefone informados são os canais oficiais que deseja divulgar publicamente.
+- A adequação às políticas do Google Ads depende também da oferta anunciada, destino, transparência comercial, funcionamento do site e demais requisitos da plataforma; a presença destas páginas não garante aprovação.
